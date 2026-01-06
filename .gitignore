@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# PyCharm / IntelliJ
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs & outputs
+*.log
+logs/
+outputs/
+cache/
+
+# RAG common (按需保留/删除)
+data/
+datasets/
+vectordb/
+chromadb/
+faiss_index/
+*.sqlite
+*.db
+
+# OS
+.DS_Store
