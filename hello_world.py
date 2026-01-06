@@ -20,3 +20,5 @@ label.setStyleSheet("background-color:red;padding:10px")
 label.show()
 
 sys.exit(app.exec())  # 开始执行程序，并且进入消息循环等待
+
+#修改了
